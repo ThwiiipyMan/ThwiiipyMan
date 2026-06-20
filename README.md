@@ -1,5 +1,8 @@
-## Hi there 👋
+Hello everyone!!!!!
 
+I am a second-year Computer Science student
+
+I'm currently learning the basics of Full-Stack Web Development (using Node.js, ExpressJS, PostgresSQL)
 <!--
 **ThwiiipyMan/ThwiiipyMan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
